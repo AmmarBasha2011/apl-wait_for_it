@@ -1,20 +1,20 @@
 {
-  "name": "wait_for_it",
-  "package": "wait-for-it",
-  "version": "1.0.0",
-  "title": "مكتبة wait_for_it — مكتبة wait_for_it للغة APL للغة APL",
-  "description": "مكتبة wait_for_it للغة APL. كلمات عربية للغة APL تلف حزمة wait_for_it.",
-  "entry": "wait_for_it_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wait-for-it"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wait_for_it"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wait_for_it"
+ "name": "wait_for_it",
+ "package": "wait-for-it",
+ "version": "1.0.0",
+ "title": "مكتبة wait_for_it للغة APL",
+ "description": "مكتبة wait_for_it للغة APL. كلمات عربية للغة APL تلف حزمة wait_for_it.",
+ "entry": "wait_for_it_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wait-for-it"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wait_for_it"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wait_for_it"
 }
